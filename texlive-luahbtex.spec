@@ -3,10 +3,10 @@
 
 Name:		texlive-%{tl_name}
 Version:	%{tl_revision}
-Release:	1
+Release:	2
 Summary:	LuaTeX with HarfBuzz library for glyph shaping
 Group:		Publishing
-URL:		https://www.ctan.org/pkg/luahbtex
+URL:		https://tug.org/texlive/
 License:	LPPL
 Source0:	https://mirrors.ctan.org/systems/texlive/tlnet/archive/luahbtex.r%{tl_revision}.tar.xz
 Source1:	https://mirrors.ctan.org/systems/texlive/tlnet/archive/luahbtex.doc.r%{tl_revision}.tar.xz
